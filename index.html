@@ -1,10 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Vantage AI Studio | Web Development & SEO</title>
+<title>Vantage AI Studio | Web Development & SEO Agency</title>
+
+<meta name="description" content="Vantage AI Studio helps businesses grow with modern websites, high converting landing pages and SEO optimization.">
 
 <style>
 
@@ -29,6 +33,7 @@ padding:20px 10%;
 background:#020617;
 position:sticky;
 top:0;
+z-index:1000;
 }
 
 .logo{
@@ -38,10 +43,14 @@ color:#38bdf8;
 }
 
 nav a{
-color:white;
 margin-left:20px;
+color:white;
 text-decoration:none;
 font-size:14px;
+}
+
+nav a:hover{
+color:#38bdf8;
 }
 
 .hero{
@@ -56,6 +65,8 @@ margin-bottom:20px;
 
 .hero p{
 color:#94a3b8;
+max-width:700px;
+margin:auto;
 margin-bottom:30px;
 }
 
@@ -66,10 +77,21 @@ padding:14px 28px;
 border-radius:6px;
 text-decoration:none;
 font-weight:bold;
+display:inline-block;
+}
+
+.btn:hover{
+opacity:0.9;
 }
 
 section{
 padding:80px 10%;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:50px;
+font-size:32px;
 }
 
 .services{
@@ -82,11 +104,16 @@ gap:30px;
 background:#020617;
 padding:30px;
 border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
 }
 
 .card h3{
-margin-bottom:10px;
 color:#38bdf8;
+margin-bottom:10px;
 }
 
 .portfolio{
@@ -101,15 +128,42 @@ padding:25px;
 border-radius:10px;
 }
 
+.testimonials{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.testimonial{
+background:#020617;
+padding:25px;
+border-radius:10px;
+}
+
+.pricing{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.price-card{
+background:#020617;
+padding:30px;
+border-radius:10px;
+text-align:center;
+}
+
+.price{
+font-size:28px;
+color:#38bdf8;
+margin:15px 0;
+}
+
 .cta{
 background:#38bdf8;
 color:black;
 text-align:center;
 padding:80px 10%;
-}
-
-.cta h2{
-margin-bottom:20px;
 }
 
 .contact form{
@@ -131,6 +185,7 @@ border:none;
 padding:14px;
 border-radius:6px;
 font-weight:bold;
+cursor:pointer;
 }
 
 footer{
@@ -138,6 +193,18 @@ text-align:center;
 padding:20px;
 background:#020617;
 color:#94a3b8;
+}
+
+.whatsapp-float{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+font-size:24px;
+padding:15px;
+border-radius:50%;
+text-decoration:none;
 }
 
 @media(max-width:700px){
@@ -154,7 +221,9 @@ gap:10px;
 }
 
 </style>
+
 </head>
+
 
 <body>
 
@@ -163,10 +232,12 @@ gap:10px;
 <div class="logo">Vantage AI Studio</div>
 
 <nav>
+
 <a href="#services">Services</a>
 <a href="#portfolio">Portfolio</a>
-<a href="#about">About</a>
+<a href="#pricing">Pricing</a>
 <a href="#contact">Contact</a>
+
 </nav>
 
 </header>
@@ -174,14 +245,16 @@ gap:10px;
 
 <section class="hero">
 
-<h1>AI Powered Web Development Agency</h1>
+<h1>Build Websites That Grow Your Business</h1>
 
 <p>
-We help startups and businesses grow online with high-converting websites,
-landing pages, and SEO optimization.
+
+We design and develop high performing websites, landing pages and SEO strategies
+that help businesses generate more leads and sales.
+
 </p>
 
-<a class="btn" href="#contact">Book a Free Consultation</a>
+<a class="btn" href="#contact">Book Free Consultation</a>
 
 </section>
 
@@ -189,32 +262,43 @@ landing pages, and SEO optimization.
 
 <section id="services">
 
-<h2 style="text-align:center;margin-bottom:40px;">Our Services</h2>
+<h2 class="section-title">Our Services</h2>
 
 <div class="services">
 
 <div class="card">
+
 <h3>Website Development</h3>
+
 <p>
-Custom modern websites built for speed, performance,
-and business growth.
+Modern responsive websites built with performance,
+speed and conversion in mind.
 </p>
+
 </div>
 
+
 <div class="card">
+
 <h3>Landing Page Design</h3>
+
 <p>
-High-conversion landing pages designed to turn visitors
-into paying customers.
+High converting landing pages designed to increase
+leads, signups and product sales.
 </p>
+
 </div>
 
+
 <div class="card">
+
 <h3>SEO Optimization</h3>
+
 <p>
-Technical and on-page SEO strategies to rank higher
-and bring organic traffic.
+Technical and on page SEO that helps your business
+rank higher on search engines.
 </p>
+
 </div>
 
 </div>
@@ -225,23 +309,34 @@ and bring organic traffic.
 
 <section id="portfolio">
 
-<h2 style="text-align:center;margin-bottom:40px;">Recent Work</h2>
+<h2 class="section-title">Recent Projects</h2>
 
 <div class="portfolio">
 
 <div class="project">
+
 <h4>SaaS Landing Page</h4>
-<p>Conversion optimized landing page for SaaS startup.</p>
+
+<p>Conversion focused landing page for a startup.</p>
+
 </div>
 
-<div class="project">
-<h4>E-commerce Website</h4>
-<p>Custom Shopify storefront with SEO optimization.</p>
-</div>
 
 <div class="project">
+
+<h4>Ecommerce Website</h4>
+
+<p>Full online store with optimized product pages.</p>
+
+</div>
+
+
+<div class="project">
+
 <h4>Local Business Website</h4>
-<p>SEO focused website that increased traffic by 300%.</p>
+
+<p>SEO optimized site generating organic leads.</p>
+
 </div>
 
 </div>
@@ -250,17 +345,89 @@ and bring organic traffic.
 
 
 
-<section id="about">
+<section>
 
-<h2 style="text-align:center;margin-bottom:20px;">About Vantage AI Studio</h2>
+<h2 class="section-title">What Clients Say</h2>
 
-<p style="max-width:700px;margin:auto;text-align:center;color:#94a3b8;">
+<div class="testimonials">
 
-Vantage AI Studio is a modern digital agency focused on building
-high performing websites and landing pages. We combine design,
-development, and SEO strategy to help businesses grow faster online.
+<div class="testimonial">
 
+<p>
+"Vantage AI Studio built our website and our leads increased dramatically."
 </p>
+
+<strong>- Startup Founder</strong>
+
+</div>
+
+<div class="testimonial">
+
+<p>
+"Highly professional team and amazing website design."
+</p>
+
+<strong>- Ecommerce Brand</strong>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="pricing">
+
+<h2 class="section-title">Pricing</h2>
+
+<div class="pricing">
+
+<div class="price-card">
+
+<h3>Landing Page</h3>
+
+<div class="price">₹7,999</div>
+
+<p>High converting landing page</p>
+
+<br>
+
+<a class="btn" href="#contact">Enquire</a>
+
+</div>
+
+
+<div class="price-card">
+
+<h3>Business Website</h3>
+
+<div class="price">₹14,999</div>
+
+<p>Professional multi page website</p>
+
+<br>
+
+<a class="btn" href="#contact">Enquire</a>
+
+</div>
+
+
+<div class="price-card">
+
+<h3>SEO Optimization</h3>
+
+<div class="price">₹9,999</div>
+
+<p>Technical SEO + On page optimization</p>
+
+<br>
+
+<a class="btn" href="#contact">Enquire</a>
+
+</div>
+
+</div>
 
 </section>
 
@@ -268,13 +435,13 @@ development, and SEO strategy to help businesses grow faster online.
 
 <section class="cta">
 
-<h2>Ready to Grow Your Business Online?</h2>
+<h2>Ready to Build Your Website?</h2>
 
-<p style="margin-bottom:20px;">
-Book a free consultation and let's build something amazing.
-</p>
+<p>Let's discuss your project today.</p>
 
-<a class="btn" href="#contact">Enquire Now</a>
+<br>
+
+<a class="btn" href="#contact">Start Your Project</a>
 
 </section>
 
@@ -282,21 +449,39 @@ Book a free consultation and let's build something amazing.
 
 <section id="contact" class="contact">
 
-<h2 style="text-align:center;margin-bottom:40px;">Book a Service</h2>
+<h2 class="section-title">Book a Service</h2>
 
-<form>
+<form action="https://formsubmit.co/vantageaistudio@gmail.com" method="POST">
 
-<input type="text" placeholder="Your Name" required>
+<input type="text" name="name" placeholder="Your Name" required>
 
-<input type="email" placeholder="Email Address" required>
+<input type="email" name="email" placeholder="Email Address" required>
 
-<input type="text" placeholder="Service Interested In">
+<input type="text" name="service" placeholder="Service Interested In">
 
-<textarea rows="5" placeholder="Tell us about your project"></textarea>
+<textarea name="message" rows="5" placeholder="Tell us about your project"></textarea>
+
+<input type="hidden" name="_captcha" value="false">
+
+<input type="hidden" name="_subject" value="New Enquiry from Vantage AI Studio Website">
 
 <button type="submit">Submit Enquiry</button>
 
 </form>
+
+<div style="text-align:center;margin-top:30px;">
+
+<p>Or message us directly</p>
+
+<br>
+
+<a class="btn" href="https://wa.me/917017690513?text=Hello%20Vantage%20AI%20Studio%2C%20I%20want%20to%20enquire%20about%20your%20services." target="_blank">
+
+Chat on WhatsApp
+
+</a>
+
+</div>
 
 </section>
 
@@ -308,5 +493,16 @@ Book a free consultation and let's build something amazing.
 
 </footer>
 
+
+
+<a class="whatsapp-float"
+href="https://wa.me/917017690513?text=Hello%20Vantage%20AI%20Studio"
+target="_blank">
+
+💬
+
+</a>
+
 </body>
+
 </html>
