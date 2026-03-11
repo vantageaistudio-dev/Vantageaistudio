@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vantage AI Studio | Web Development & SEO</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+line-height:1.6;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#020617;
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+color:#38bdf8;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-size:14px;
+}
+
+.hero{
+padding:120px 10%;
+text-align:center;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.hero p{
+color:#94a3b8;
+margin-bottom:30px;
+}
+
+.btn{
+background:#38bdf8;
+color:black;
+padding:14px 28px;
+border-radius:6px;
+text-decoration:none;
+font-weight:bold;
+}
+
+section{
+padding:80px 10%;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:#020617;
+padding:30px;
+border-radius:10px;
+}
+
+.card h3{
+margin-bottom:10px;
+color:#38bdf8;
+}
+
+.portfolio{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.project{
+background:#020617;
+padding:25px;
+border-radius:10px;
+}
+
+.cta{
+background:#38bdf8;
+color:black;
+text-align:center;
+padding:80px 10%;
+}
+
+.cta h2{
+margin-bottom:20px;
+}
+
+.contact form{
+display:grid;
+gap:15px;
+max-width:500px;
+margin:auto;
+}
+
+input, textarea{
+padding:12px;
+border:none;
+border-radius:6px;
+}
+
+button{
+background:#38bdf8;
+border:none;
+padding:14px;
+border-radius:6px;
+font-weight:bold;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+color:#94a3b8;
+}
+
+@media(max-width:700px){
+
+.hero h1{
+font-size:32px;
+}
+
+header{
+flex-direction:column;
+gap:10px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Vantage AI Studio</div>
+
+<nav>
+<a href="#services">Services</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<h1>AI Powered Web Development Agency</h1>
+
+<p>
+We help startups and businesses grow online with high-converting websites,
+landing pages, and SEO optimization.
+</p>
+
+<a class="btn" href="#contact">Book a Free Consultation</a>
+
+</section>
+
+
+
+<section id="services">
+
+<h2 style="text-align:center;margin-bottom:40px;">Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Website Development</h3>
+<p>
+Custom modern websites built for speed, performance,
+and business growth.
+</p>
+</div>
+
+<div class="card">
+<h3>Landing Page Design</h3>
+<p>
+High-conversion landing pages designed to turn visitors
+into paying customers.
+</p>
+</div>
+
+<div class="card">
+<h3>SEO Optimization</h3>
+<p>
+Technical and on-page SEO strategies to rank higher
+and bring organic traffic.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="portfolio">
+
+<h2 style="text-align:center;margin-bottom:40px;">Recent Work</h2>
+
+<div class="portfolio">
+
+<div class="project">
+<h4>SaaS Landing Page</h4>
+<p>Conversion optimized landing page for SaaS startup.</p>
+</div>
+
+<div class="project">
+<h4>E-commerce Website</h4>
+<p>Custom Shopify storefront with SEO optimization.</p>
+</div>
+
+<div class="project">
+<h4>Local Business Website</h4>
+<p>SEO focused website that increased traffic by 300%.</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="about">
+
+<h2 style="text-align:center;margin-bottom:20px;">About Vantage AI Studio</h2>
+
+<p style="max-width:700px;margin:auto;text-align:center;color:#94a3b8;">
+
+Vantage AI Studio is a modern digital agency focused on building
+high performing websites and landing pages. We combine design,
+development, and SEO strategy to help businesses grow faster online.
+
+</p>
+
+</section>
+
+
+
+<section class="cta">
+
+<h2>Ready to Grow Your Business Online?</h2>
+
+<p style="margin-bottom:20px;">
+Book a free consultation and let's build something amazing.
+</p>
+
+<a class="btn" href="#contact">Enquire Now</a>
+
+</section>
+
+
+
+<section id="contact" class="contact">
+
+<h2 style="text-align:center;margin-bottom:40px;">Book a Service</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="text" placeholder="Service Interested In">
+
+<textarea rows="5" placeholder="Tell us about your project"></textarea>
+
+<button type="submit">Submit Enquiry</button>
+
+</form>
+
+</section>
+
+
+
+<footer>
+
+<p>© 2026 Vantage AI Studio | All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
